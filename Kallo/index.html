@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="day">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>کلو | KALLO</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;500;800;900&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4e8d3;--ink:#2b1a10;--card:#fff8ec;--accent:#a63d22;--sea:#176b6b}
+[data-theme=night]{--bg:#101827;--ink:#f6e7c9;--card:#1a2436;--accent:#e8a33d;--sea:#57b8b2}
+*{box-sizing:border-box}body{margin:0;font-family:Vazirmatn,sans-serif;background:var(--bg);color:var(--ink);transition:background 1.2s,color 1.2s}
+header{position:fixed;inset:0 0 auto;z-index:10;display:flex;justify-content:space-between;padding:16px 5vw;color:#fff;text-shadow:0 2px 12px #0009}
+.logo{font-size:30px;font-weight:900}.logo span{font-family:Fraunces,serif;letter-spacing:.25em;font-size:15px}
+button{font:inherit;cursor:pointer;border:1px solid #fff8;background:#0005;color:#fff;border-radius:999px;padding:8px 16px;backdrop-filter:blur(6px)}
+.hero{position:relative;height:100svh;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 1.6s ease}
+.hero .night{opacity:0}[data-theme=night] .hero .night{opacity:1}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,#000a)}
+.hero-text{position:absolute;z-index:2;bottom:9vh;inset-inline:6vw;color:#fff}
+.hero-text h1{font-size:clamp(70px,15vw,180px);margin:0;line-height:1;text-shadow:0 4px 30px #000}
+.hero-text p{font-size:clamp(18px,3vw,30px);max-width:650px}
+.switch{position:absolute;z-index:3;top:86px;inset-inline-end:5vw;background:#0007;font-size:17px}
+section{padding:90px 6vw;max-width:1250px;margin:auto}h2{font-size:clamp(34px,6vw,64px);margin:.2em 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{background:var(--card);border-radius:22px;overflow:hidden;box-shadow:0 18px 45px #0002;transition:background 1.2s}
+.card img{width:100%;height:320px;object-fit:cover}.card div{padding:22px}
+.majles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.majles article{background:var(--card);padding:24px;border-radius:18px;border-top:5px solid var(--accent)}
+.tag{color:var(--sea);font-weight:800}.filters button{color:var(--ink);border-color:var(--accent);background:transparent;margin:4px}
+.bal{background-image:linear-gradient(#0009,#0009),url(images/hasir.jpg);background-size:cover;color:#fff;border-radius:28px}
+footer{padding:50px 6vw;text-align:center}a{color:var(--accent)}
+[lang=en]{display:none}html[dir=ltr] [lang=en]{display:block}html[dir=ltr] [lang=fa]{display:none}
+html[dir=ltr] body{font-family:Fraunces,Vazirmatn,serif}
+</style></head><body>
+<header><div class="logo">کلو <span>KALLO</span></div><div><button onclick="setLang('fa')">FA</button> <button onclick="setLang('en')">EN</button></div></header>
+<div class="hero">
+<img src="images/hero-day.jpg" alt="Kallo terrace by day">
+<img class="night" src="images/hero-night.jpg" alt="Same Kallo terrace at night, lanterns on">
+<button class="switch" onclick="toggleTheme()" id="themeBtn">🌙 شب / Night</button>
+<div class="hero-text"><h1 lang="fa">کلو</h1><h1 lang="en">KALLO</h1>
+<p lang="fa">کلو فقط قلیون نیست؛ دویست تا سیصد سال فرهنگ و زندگی روزمره جنوب است.</p>
+<p lang="en">Kallo is not just a hookah; it carries two to three centuries of southern life and culture.</p></div></div>
+
+<section><h2 lang="fa">از بوشهر، با دست</h2><h2 lang="en">From Bushehr, by hand</h2>
+<p lang="fa">همه‌چیز دست‌ساز است؛ حتی تک‌تک قطعات خود قلیون و کوزه سفالی‌اش. بسته‌بندی‌ها حصیری‌اند و به دست زنان بوشهری بافته می‌شوند. ترکیب‌ها از ابتدا، از چوب، با دست آماده می‌شوند و هرکدام مزاج خودشان را دارند.</p>
+<p lang="en">Everything is handmade, even every part of the hookah and its clay jar. The hasir packaging is woven by the women of Bushehr. Each blend is prepared by hand from the very beginning, from wood, and has its own temperament.</p>
+<div class="grid">
+<div class="card"><img src="images/weaving.jpg"><div><h3 lang="fa">بافت حصیر</h3><h3 lang="en">Weaving hasir</h3></div></div>
+<div class="card"><img src="images/kallo.jpg"><div><h3 lang="fa">کلوِ دست‌ساز</h3><h3 lang="en">The handmade Kallo</h3></div></div>
+<div class="card"><img src="images/herbs.jpg"><div><h3 lang="fa">ترکیب و مزاج</h3><h3 lang="en">Blend and temperament</h3></div></div>
+</div></section>
+
+<section class="bal"><h2 lang="fa">«بل»</h2><h2 lang="en">The “Bal”</h2>
+<p lang="fa">ظرف بلند حصیری تنباکو؛ سوراخ‌های ریزش جریان هوا را حفظ می‌کند. بل سنتی تا ۳۰ کیلو جا می‌گیرد و نسخه یک‌کیلویی‌اش هم آماده شده است؛ یک هدیه صنایع‌دستی.</p>
+<p lang="en">The tall woven vessel for the blend; its tiny holes keep the air flowing. A traditional bal holds up to 30 kg, and a 1 kg version is now made: a handcrafted gift.</p></section>
+
+<section><h2 lang="fa">ده مجلس</h2><h2 lang="en">Ten Gatherings</h2>
+<div class="filters"><button onclick="filter('all')">همه / All</button><button onclick="filter('warm')">گرم / Warm</button><button onclick="filter('cool')">سرد / Cool</button><button onclick="filter('balanced')">معتدل / Balanced</button></div>
+<div class="majles" id="majles"></div></section>
+
+<footer><p lang="fa">برای سفارش و ارتباط:</p><p lang="en">For orders and contact:</p>
+<a href="https://www.instagram.com/chaykhoonehkicheh">@chaykhoonehkicheh</a></footer>
+<script>
+const data=[["مجلس خاک جنوب","Southern Earth","warm"],["مجلس حصیر","Hasir","balanced"],["مجلس دریا","The Sea","cool"],["مجلس نخل","Palm","warm"],["مجلس غروب","Sunset","warm"],["مجلس نسیم","Breeze","cool"],["مجلس کوزه","Clay Jar","balanced"],["مجلس بل","Bal","balanced"],["مجلس شب‌چره","Night Feast","warm"],["مجلس کلو","Kallo","balanced"]];
+const names={warm:"گرم / Warm",cool:"سرد / Cool",balanced:"معتدل / Balanced"};
+function render(f="all"){majles.innerHTML=data.map((d,i)=>f=="all"||d[2]==f?`<article><small>${String(i+1).padStart(2,"0")}</small><h3 lang="fa">${d[0]}</h3><h3 lang="en">${d[1]}</h3><p class="tag">${names[d[2]]}</p></article>`:"").join("")}
+function filter(f){render(f)} render();
+function toggleTheme(){const h=document.documentElement;const night=h.dataset.theme!=="night";h.dataset.theme=night?"night":"day";themeBtn.textContent=night?"☀️ روز / Day":"🌙 شب / Night"}
+function setLang(l){document.documentElement.lang=l;document.documentElement.dir=l=="fa"?"rtl":"ltr"}
+</script></body></html>
